@@ -1,0 +1,8 @@
+user-data/
+extensions/
+workspace/.cohort/
+workspace/.mcp.json
+workspace/.claude/
+workspace/CLAUDE.md
+workspace/.env
+workspace/.gitignore
